@@ -3,23 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>North Pole Direct Messenger — Parent Guide</title>
+  <title>North Pole Direct Messenger — Parent Workshop Guide</title>
   <link rel="icon" type="image/x-icon" href="../favicon.ico" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-dark: #0b192c;
-      --bg-card: #132640;
-      --bg-card-inner: #0e1d33;
+      --bg-dark: #071710;
+      --bg-card: #0d2419;
+      --bg-card-inner: #091a12;
+      --bg-highlight: #133324;
       --red-primary: #c82333;
       --red-hover: #a71d2a;
-      --green-accent: #2e7d32;
-      --gold: #f5c542;
-      --text-main: #f8fafc;
-      --text-muted: #cbd5e1;
-      --border-subtle: rgba(255, 255, 255, 0.12);
+      --gold: #e5b84b;
+      --gold-soft: rgba(229, 184, 75, 0.14);
+      --gold-border: rgba(229, 184, 75, 0.35);
+      --text-main: #f3f7f4;
+      --text-muted: #b7cbc0;
+      --border-subtle: rgba(183, 203, 192, 0.16);
     }
 
     * {
@@ -30,7 +32,7 @@
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at top, #183459 0%, var(--bg-dark) 65%);
+      background: radial-gradient(circle at top, #123324 0%, var(--bg-dark) 70%);
       color: var(--text-main);
       line-height: 1.65;
       min-height: 100vh;
@@ -47,53 +49,53 @@
       margin-bottom: 2.25rem;
       padding: 2rem 1.5rem;
       background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--gold-border);
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
     }
 
     .badge {
       display: inline-block;
-      background: rgba(245, 197, 66, 0.15);
+      background: var(--gold-soft);
       color: var(--gold);
-      border: 1px solid rgba(245, 197, 66, 0.35);
-      font-size: 0.8rem;
+      border: 1px solid var(--gold-border);
+      font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      padding: 0.3rem 0.85rem;
+      padding: 0.32rem 0.9rem;
       border-radius: 999px;
       margin-bottom: 0.85rem;
     }
 
     h1 {
       font-family: 'Mountains of Christmas', cursive;
-      font-size: clamp(2.25rem, 5vw, 3.25rem);
+      font-size: clamp(2.3rem, 5vw, 3.3rem);
       color: #ffffff;
       letter-spacing: 0.02em;
       line-height: 1.15;
       margin-bottom: 0.5rem;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
     }
 
     .subtitle {
       color: var(--text-muted);
       font-size: 1.05rem;
-      max-width: 540px;
+      max-width: 550px;
       margin: 0 auto;
     }
 
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 18px;
+      border-radius: 16px;
       padding: 1.75rem;
       margin-bottom: 1.5rem;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
     }
 
     h2 {
-      font-size: 1.35rem;
+      font-size: 1.32rem;
       color: var(--gold);
       margin-bottom: 0.9rem;
       display: flex;
@@ -116,9 +118,10 @@
 
     .notice {
       background: var(--bg-card-inner);
+      border: 1px solid var(--gold-border);
       border-left: 4px solid var(--gold);
-      padding: 0.9rem 1.1rem;
-      border-radius: 8px;
+      padding: 0.95rem 1.15rem;
+      border-radius: 10px;
       font-size: 0.95rem;
       color: var(--text-muted);
       margin-top: 1rem;
@@ -145,15 +148,15 @@
       top: 0.1rem;
       width: 1.9rem;
       height: 1.9rem;
-      background: var(--red-primary);
-      color: #ffffff;
-      font-weight: 700;
+      background: var(--gold);
+      color: #071710;
+      font-weight: 800;
       font-size: 0.95rem;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 8px rgba(200, 35, 51, 0.45);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
     }
 
     .step-title {
@@ -177,15 +180,16 @@
       background: var(--bg-card-inner);
       border: 1px solid var(--border-subtle);
       border-radius: 10px;
-      padding: 0.85rem 1rem;
-      margin-top: 0.6rem;
+      padding: 0.9rem 1.05rem;
+      margin-top: 0.65rem;
       font-size: 0.93rem;
       color: var(--text-muted);
     }
 
     code {
-      background: rgba(255, 255, 255, 0.1);
+      background: var(--bg-highlight);
       color: var(--gold);
+      border: 1px solid rgba(229, 184, 75, 0.22);
       padding: 0.15rem 0.45rem;
       border-radius: 5px;
       font-size: 0.9em;
@@ -198,16 +202,17 @@
     }
 
     a.inline-link:hover {
-      color: #ffe082;
+      color: #f7d47c;
     }
 
     .cta-section {
       text-align: center;
       margin-top: 2.25rem;
       padding: 2rem 1.5rem;
-      background: linear-gradient(145deg, #162e4d, #0f2138);
-      border: 1px solid rgba(245, 197, 66, 0.3);
-      border-radius: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--gold-border);
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
     }
 
     .cta-section p {
@@ -218,19 +223,19 @@
 
     .cta-button {
       display: inline-block;
-      background: var(--red-primary);
-      color: #ffffff;
+      background: var(--gold);
+      color: #071710;
       text-decoration: none;
-      font-weight: 700;
-      font-size: 1.15rem;
+      font-weight: 800;
+      font-size: 1.1rem;
       padding: 0.95rem 2.25rem;
-      border-radius: 999px;
-      box-shadow: 0 6px 20px rgba(200, 35, 51, 0.5);
-      transition: transform 0.15s ease, background-color 0.15s ease;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      transition: transform 0.15s ease, filter 0.15s ease;
     }
 
     .cta-button:hover {
-      background: var(--red-hover);
+      filter: brightness(1.06);
       transform: translateY(-2px);
     }
 
@@ -238,59 +243,59 @@
       text-align: center;
       margin-top: 2rem;
       font-size: 0.85rem;
-      color: #94a3b8;
+      color: var(--text-muted);
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="badge">Parent Setup &amp; Quick-Start Guide</div>
+      <div class="badge">Official Workshop Field Manual • Parent Guide</div>
       <h1>North Pole Direct Messenger</h1>
-      <p class="subtitle">Everything you need to set up a personalized, magical chat with Santa before handing the screen over to your kids.</p>
+      <p class="subtitle">Everything parents need to configure Santa's workshop terminal, personalize the family dossier, and get a free Gemini API key.</p>
     </header>
 
     <!-- ABOUT THE SITE -->
     <section class="card">
       <h2>🎄 About the Site</h2>
       <p>
-        <strong>North Pole Direct Messenger</strong> is a free, kid-friendly chat wrapper powered by Google Gemini AI with custom instructions designed to feel like a real, warm conversation with Santa Claus. When kids open the page, they simply press <strong>"Connect to the North Pole"</strong> to start chatting during the hours you allow.
+        <strong>North Pole Direct Messenger</strong> is a free wrapper for a Google Gemini AI chat using custom North Pole instructions so conversations feel warm, magical, and true to Santa. When kids visit the main page, they tap <strong>"Connect to the North Pole"</strong> to chime Santa's desk terminal and start chatting.
       </p>
       <div class="notice">
-        <strong>100% Private &amp; Stored Locally:</strong> Your Gemini API key, family notes, and chat history are saved directly inside your web browser on this device—nothing is sent to or stored on an external database. Because everything stays on your device, you will need to re-enter your details if you switch to a different phone, tablet, or computer, and chats will not carry over between devices.
+        <strong>Saved Locally on Your Device:</strong> Your Gemini API key, family details, and chat history are stored locally in your browser—nothing is shared or uploaded to an external server. Because everything stays local to your device, you will need to re-enter your details if you switch devices, and past chats will not carry over to a new device.
       </div>
     </section>
 
     <!-- HOW TO USE -->
     <section class="card">
-      <h2>🎅 How to Set Up &amp; Use</h2>
+      <h2>🎅 How to Use</h2>
       <ol class="steps">
         <li>
-          <span class="step-title">Open the Hidden Parent Menu</span>
-          Go to the main messenger page and <strong>click or tap the icon in the top-left corner 3 times quickly</strong>. Kids only see the regular North Pole screen, keeping all settings tucked out of sight.
+          <span class="step-title">Unlock Parent Workshop Controls</span>
+          Open the main site and <strong>click or tap the logo/icon in the top-left corner 3 times</strong> to open the hidden parent menu.
         </li>
         <li>
-          <span class="step-title">Set Santa's Active Hours</span>
-          Choose when Santa is "online" and available to chat:
+          <span class="step-title">Set Active Hours to Chat with Santa</span>
+          Choose when the terminal is open for live chats:
           <ul class="sub-list">
-            <li>Set a custom daily window (for example, <strong>4:00 PM to 7:30 PM</strong> so chats don't delay bedtime).</li>
-            <li>Switch to <strong>Always Online</strong> for anytime holiday fun, or <strong>Always Offline</strong> if Santa needs a break (outside active hours, kids receive a festive message letting them know Santa is away in the workshop).</li>
+            <li>Set your daily window (for example, <strong>3:00 PM to 9:00 PM</strong>) using <strong>Daily Schedule</strong>.</li>
+            <li>Use <strong>Always Available</strong> if you want Santa ready anytime, or <strong>Out of Office</strong> when you want automated workshop replies during off-hours.</li>
           </ul>
         </li>
         <li>
-          <span class="step-title">Add Family &amp; Kid Details</span>
-          Fill in as much detail as you can so Santa sounds like he truly knows your household. The more context you give, the more magical the conversation feels!
+          <span class="step-title">Fill Out Family &amp; Kid Details</span>
+          Add as much information as you can inside the family dossier so the chat feels as magical and personal as possible.
           <div class="ideas-box">
-            <strong>Helpful details to include:</strong> Kids' names and ages, favorite colors/hobbies/toys, Christmas wishlist items, recent achievements or milestones (losing a tooth, learning to ride a bike, good grades), gentle habits to work on, parent/guardian names, family pets, type of home (house, apartment, camper/trailer—especially if you don't have a chimney!), and the city or state you live in.
+            <strong>Great details to include:</strong> Kids' names and ages, favorite things, Christmas wishes, recent achievements and milestones, gentle habits or things to work on, parent/guardian names (and how Santa should address parents vs. kids), pets, type of housing, and where you live—anything you think Santa should already know about your kids.
           </div>
         </li>
         <li>
-          <span class="step-title">Paste Your Gemini API Key &amp; Start Chatting</span>
-          Paste your free Gemini API key (instructions below), save your settings, and close the parent menu. Press <strong>Connect to the North Pole</strong> to test it out!
+          <span class="step-title">Add Your Gemini API Key &amp; Chat</span>
+          Paste your free Gemini API key into the key field, close the parent menu, and test out connecting to Santa.
         </li>
         <li>
-          <span class="step-title">Use the Reset Button Anytime</span>
-          Need to clear the screen after testing Santa yourself, or starting fresh for a second child? Open the parent menu and tap the <strong>Reset Chat</strong> button—it wipes only the conversation history while keeping your API key and family details safely saved.
+          <span class="step-title">Reset Chat Whenever Needed</span>
+          Use the <strong>Reset Chat</strong> button in the parent menu to clear the conversation—great for parent testing or starting a fresh chat—without wiping your saved details.
         </li>
       </ol>
     </section>
@@ -299,40 +304,40 @@
     <section class="card">
       <h2>🔑 How to Get Your FREE Gemini API Key</h2>
       <p>
-        To power Santa's responses for free, this site uses your own personal Google Gemini API key. Google provides a generous free tier that is more than enough for family holiday chats—no credit card required.
+        This site uses your own free Google Gemini API key to generate Santa's replies. Google offers a free tier that works great for family chats without requiring a credit card.
       </p>
       <ol class="steps">
         <li>
-          <span class="step-title">Visit Google AI Studio</span>
-          Open <a class="inline-link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> and sign in with any standard Google account.
+          <span class="step-title">Go to Google AI Studio</span>
+          Visit <a class="inline-link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/apikey</a> and sign in with your Google account.
         </li>
         <li>
-          <span class="step-title">Create a New Key</span>
-          Click the <strong>Create API key</strong> button. If prompted to select a project, choose <strong>Create API key in new project</strong>.
+          <span class="step-title">Create an API Key</span>
+          Click <strong>Create API key</strong> (and select or create a Google Cloud project if prompted).
         </li>
         <li>
-          <span class="step-title">Copy Your Key</span>
-          Once your key appears (it starts with <code>AIza...</code>), click <strong>Copy</strong>.
+          <span class="step-title">Copy the Key</span>
+          Copy your generated key (it starts with <code>AIza...</code>).
         </li>
         <li>
           <span class="step-title">Paste It Into the Parent Menu</span>
-          Open North Pole Direct Messenger, tap the top-left logo <strong>3 times</strong>, paste the key into the API Key field, and save.
+          Open the hidden parent menu on the messenger site (3 clicks on the top-left icon), paste your key into the API key field, and save.
         </li>
         <li>
-          <span class="step-title">(Optional) Lock the Key to This Website</span>
-          For extra peace of mind, click your key inside Google AI Studio, select <strong>Edit API key</strong>, choose <strong>HTTP referrers (web sites)</strong> under Application restrictions, and add <code>https://ahill898.github.io/*</code> so the key can only be used on this site.
+          <span class="step-title">(Optional) Restrict the Key to This Website</span>
+          In Google AI Studio, open your key's settings, enable <strong>HTTP referrers (web sites)</strong>, and add <code>https://ahill898.github.io/*</code> so your key is restricted to this site.
         </li>
       </ol>
     </section>
 
-    <!-- LAUNCH CTA -->
+    <!-- CHAT WITH SANTA CTA -->
     <section class="cta-section">
-      <p>Ready to test your setup or hand the device over to your kids?</p>
+      <p>Ready to configure your workshop settings or start chatting?</p>
       <a class="cta-button" href="../">🎅 Chat with Santa</a>
     </section>
 
     <footer>
-      North Pole Direct Messenger • Bookmark this page (<code>/instructions</code>) so you can easily find the parent menu steps later!
+      North Pole Direct Messenger • Save or bookmark <code>/instructions</code> for easy parent reference.
     </footer>
   </div>
 </body>
