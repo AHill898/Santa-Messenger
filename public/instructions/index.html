@@ -207,7 +207,8 @@
 
     .cta-section {
       text-align: center;
-      margin-top: 2.25rem;
+      margin-top: 1.5rem;
+      margin-bottom: 1.5rem;
       padding: 2rem 1.5rem;
       background: var(--bg-card);
       border: 1px solid var(--gold-border);
@@ -237,6 +238,35 @@
     .cta-button:hover {
       filter: brightness(1.06);
       transform: translateY(-2px);
+    }
+
+    .support-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.15rem;
+    }
+
+    .secondary-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #143827;
+      color: #f5cc66;
+      border: 1px solid rgba(229, 184, 75, 0.45);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.7rem 1.25rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .secondary-button:hover {
+      background: #1b4a34;
+      border-color: var(--gold);
+      transform: translateY(-1px);
     }
 
     footer {
