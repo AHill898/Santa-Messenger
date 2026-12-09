@@ -1,0 +1,6 @@
+{
+  "name": "North Pole Direct Messenger",
+  "description": "A festive, cozy holiday messenger for kids to send letters and chat live with Santa Claus at the North Pole.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
